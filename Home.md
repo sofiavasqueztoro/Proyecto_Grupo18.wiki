@@ -47,8 +47,6 @@ Autores: Isabella Caputi - 202122075 Mario Velasquez - 202020502 Sofia Vasquez -
   - **Retos enfrentados**: Conectar los resultados de los modelos con el CANVA realizado, el bono como tal y coordinar la integración del trabajo grupal.  
   - **Uso de ChatGPT**: apoyo en la estructuración del CANVA, ayuda con los modelos implementados (especialmente el de BERT).  
 
----
-
 ## Distribución de Puntos (100)  
 
 - Mario Velásquez: **33,33 puntos**  
