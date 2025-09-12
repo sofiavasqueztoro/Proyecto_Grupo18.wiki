@@ -45,7 +45,7 @@ Autores: Isabella Caputi - 202122075 Mario Velasquez - 202020502 Sofia Vasquez -
   - **Rol**: Responsable de vincular el trabajo con la estrategia de negocio explicada en el CANVA y la comunicación de resultados. También apoyó en los modelos de analítica y en la gestión del repositorio.  
   - **Tareas realizadas**: Elaboración del **Machine Learning Canvas**, desarrollo de un modelo adicional de Random Forest, realizo el bono con embeddings apoyado con un modelo de BERT y apoyo en la administración de GitHub.  
   - **Retos enfrentados**: Conectar los resultados de los modelos con el CANVA realizado, el bono como tal y coordinar la integración del trabajo grupal.  
-  - **Uso de ChatGPT**: apoyo en la estructuración del CANVA, ayuda con los modelos implementados (para Random Forest para ajustar los hiperparametros, y especialmente para BERT mucha ayuda en todo el tema de embeddings y utilizacion del modelo como tal).  
+  - **Uso de ChatGPT**: apoyo en la estructuración del CANVA, ayuda con los modelos implementados (para Random Forest para la definicion del pipeline y para ajustar los hiperparametros, y especialmente para BERT mucha ayuda en todo el tema de embeddings y utilizacion del modelo como tal).  
 
 ## Distribución de Puntos (100)  
 
