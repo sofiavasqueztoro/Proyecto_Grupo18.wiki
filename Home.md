@@ -24,8 +24,31 @@ Objetivo:
 
 Autores: Isabella Caputi - 202122075 Mario Velasquez - 202020502 Sofia Vasquez - 202123910
 
+#Sección 1. (20%) Documentación del proceso de aprendizaje automático. 
+https://uniandes-my.sharepoint.com/:w:/r/personal/i_caputi_uniandes_edu_co/Documents/CanvasML%20Proyecto%201.docx?d=w4abd8e8e3b3b4bfbab94f22059d5ae59&csf=1&web=1&e=jjyBjY
 
-# Trabajo en Equipo  
+#Sección 2. (20%) Entendimiento y preparación de los datos.
+En el notebook .
+
+#Sección 3. (20%) Modelado y evaluación.
+
+#Sección 4. (20%) Resultados. 
+
+a. Descripción de los resultados obtenidos, que permita a la organización comprenderlos,
+haciendo énfasis en el análisis de las métricas de calidad arrojadas por los modelos
+utilizados y cómo aportan en la consecución de los objetivos del negocio.
+b. Incluir el análisis de las palabras identificadas para relacionar las opiniones con los ODS
+y posibles estrategias que la organización debe plantear utilizando los resultados
+obtenidos en los modelos analíticos y una justificación de por qué esa información es
+útil para ellos.
+c. Entregar los datos de prueba compartidos, en formato excel, con una columna adicional
+que contiene la etiqueta asignada por el modelo que seleccionaron. Este archivo se
+utiliza para determinar el f1-score de su modelo analítico y compararlo con los de los
+diferentes grupos para asignar parte de la nota del grupo. 
+d. Generar un video de máximo 5 minutos explicando su proyecto y resultados. El video
+debe estar en la wiki respectiva.
+
+#Sección 5. (8%) Trabajo en equipo
 
 ## Roles y Tareas  
 
@@ -71,3 +94,4 @@ Autores: Isabella Caputi - 202122075 Mario Velasquez - 202020502 Sofia Vasquez -
 
 - Optimizar la planificación del tiempo para mejorar el manejo del tiempo
 - Mejor comunicación con el grupo y realizar mas reuniones de seguimiento 
+
