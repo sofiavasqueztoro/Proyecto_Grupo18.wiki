@@ -25,6 +25,7 @@ Objetivo:
 Autores: Isabella Caputi - 202122075 Mario Velasquez - 202020502 Sofia Vasquez - 202123910
 
 ## Sección 1. (20%) Documentación del proceso de aprendizaje automático. 
+Se encuentra en el repositorio, o este enlace de documento:
 https://uniandes-my.sharepoint.com/:w:/r/personal/i_caputi_uniandes_edu_co/Documents/CanvasML%20Proyecto%201.docx?d=w4abd8e8e3b3b4bfbab94f22059d5ae59&csf=1&web=1&e=jjyBjY
 
 ## Sección 2. (20%) Entendimiento y preparación de los datos.
