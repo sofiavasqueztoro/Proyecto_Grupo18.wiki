@@ -35,7 +35,8 @@ En el notebook Final_Proyecto_1.ipynb en el repositorio: https://github.com/sofi
 
 ## Sección 3. (20%) Modelado y evaluación.
 En el notebook Final_Proyecto_1.ipynb en el repositorio: https://github.com/sofiavasqueztoro/Proyecto_Grupo18.git
-BONO de modelo de embeddings: notebook P1_BERT.ipynb
+
+BONO de modelo de embeddings: notebook P1_BERT.ipynb en el repositorio: https://github.com/sofiavasqueztoro/Proyecto_Grupo18.git
 
 ## Sección 4. (20%) Resultados. 
 
