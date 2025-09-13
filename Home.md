@@ -24,15 +24,15 @@ Objetivo:
 
 Autores: Isabella Caputi - 202122075 Mario Velasquez - 202020502 Sofia Vasquez - 202123910
 
-# Sección 1. (20%) Documentación del proceso de aprendizaje automático. 
+## Sección 1. (20%) Documentación del proceso de aprendizaje automático. 
 https://uniandes-my.sharepoint.com/:w:/r/personal/i_caputi_uniandes_edu_co/Documents/CanvasML%20Proyecto%201.docx?d=w4abd8e8e3b3b4bfbab94f22059d5ae59&csf=1&web=1&e=jjyBjY
 
-# Sección 2. (20%) Entendimiento y preparación de los datos.
+## Sección 2. (20%) Entendimiento y preparación de los datos.
 En el notebook .
 
-# Sección 3. (20%) Modelado y evaluación.
+## Sección 3. (20%) Modelado y evaluación.
 
-# Sección 4. (20%) Resultados. 
+## Sección 4. (20%) Resultados. 
 
 a. Descripción de los resultados obtenidos, que permita a la organización comprenderlos,
 haciendo énfasis en el análisis de las métricas de calidad arrojadas por los modelos
@@ -48,9 +48,9 @@ diferentes grupos para asignar parte de la nota del grupo.
 d. Generar un video de máximo 5 minutos explicando su proyecto y resultados. El video
 debe estar en la wiki respectiva.
 
-# Sección 5. (8%) Trabajo en equipo
+## Sección 5. (8%) Trabajo en equipo
 
-## Roles y Tareas  
+# Roles y Tareas  
 
 - **Mario Velásquez – Líder de Proyecto y Analítica (10 horas)**  
   - **Rol**: coordinó la gestión general del proyecto, verificando el cumplimiento de entregables y organizando al grupo.
