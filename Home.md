@@ -75,7 +75,7 @@ O en este link: https://www.canva.com/design/DAGyrtD3Y_Y/zrkBFva_3LasQTYU5w3y7w/
   - **Rol**: coordinó la gestión general del proyecto, verificando el cumplimiento de entregables y organizando al grupo.
   - **Tareas realizadas**: desarrollo de un modelo de Bayes-Ingenuo de analítica de textos y redacción de las conclusiones a partir de los resultados obtenidos del modelo escogido.  
   - **Retos enfrentados**: garantizar la coherencia entre resultados técnicos y comunicarlos efectivamente.
-  - **Uso de ChatGPT**: apoyo en la interpretación de métricas y apoyo con el modelo de Bayes-Ingenuo. 
+  - **Uso de ChatGPT**: apoyo en la interpretación de métricas y apoyo con la selección específica del modelo de Bayes-Ingenuo. 
 
 - **Sofía Vásquez – Líder de Datos y Gestión en GitHub (10 horas)**  
   - **Rol**: responsable de la preparación, limpieza y organización de los datos, así como la gestion del proyecto en GitHub.  
