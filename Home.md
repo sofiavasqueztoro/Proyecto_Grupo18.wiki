@@ -63,6 +63,8 @@ En el archivo prediccionesRandomForest_prueba.xlsx en el repositorio: https://gi
 d. Generar un video de máximo 5 minutos explicando su proyecto y resultados. El video
 debe estar en la wiki respectiva.
 
+Link del video: https://youtu.be/UvVduBh19RQ
+
 En el repositorio: https://github.com/sofiavasqueztoro/Proyecto_Grupo18.git
 
 O en este link: https://www.canva.com/design/DAGyrtD3Y_Y/zrkBFva_3LasQTYU5w3y7w/edit?utm_content=DAGyrtD3Y_Y&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
